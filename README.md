@@ -1,4 +1,6 @@
-# service-template
+# onboarding-test
+
+A throwaway service created from Karppimc/service-template to test the homelab platform's onboarding path (Karppimc/homelab-platform#135). It is archived after the test.
 
 A template for a service on the [homelab platform](https://github.com/Karppimc/homelab-platform): a small Go HTTP service with a Dockerfile, a CI pipeline and the one values file the platform needs to run it. A service created from it starts on the paved road: it passes the platform's policies, is scraped by Prometheus and deploys through Argo CD without writing any Kubernetes manifests.
 

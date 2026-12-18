@@ -1,4 +1,6 @@
-# service-template
+# onboarding-test
+
+A throwaway service created from Karppimc/service-template to test the homelab platform's onboarding path (Karppimc/homelab-platform#135). It is archived after the test.
 
 Template for a Go service on the homelab platform (Karppimc/homelab-platform): code skeleton, Dockerfile, CI and the values file for the platform's service chart.
 

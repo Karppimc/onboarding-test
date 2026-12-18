@@ -3,11 +3,11 @@
 # Labels, security context, probes and metrics come from the chart.
 
 # Name of the service in the cluster. Change it when you create a service from the template
-name: service-template
+name: onboarding-test
 
 image:
   # ghcr.io/<owner>/<repository>, lowercase. CI pushes here
-  repository: ghcr.io/karppimc/service-template
+  repository: ghcr.io/karppimc/onboarding-test
   # The commit SHA of the image to run. Release a new version by changing it in a
   # pull request, after CI has pushed the image for that commit
   tag: "0000000000000000000000000000000000000000"
@@ -30,4 +30,4 @@ resources:
     memory: 64Mi
 
 env:
-  SERVICE_NAME: service-template
+  SERVICE_NAME: onboarding-test
