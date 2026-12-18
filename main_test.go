@@ -28,6 +28,9 @@ func TestIndexReportsServiceAndVersion(t *testing.T) {
 	if body["service"] != "example" || body["version"] != "abc123" {
 		t.Errorf("body = %v, want service example and version abc123", body)
 	}
+	if body["message"] == "" {
+		t.Errorf("body = %v, want a message", body)
+	}
 }
 
 func TestHealthzIsOKEvenWhenNotReady(t *testing.T) {

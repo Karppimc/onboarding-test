@@ -84,6 +84,7 @@ func (a *app) index(w http.ResponseWriter, _ *http.Request) {
 		"service":  a.name,
 		"version":  a.version,
 		"hostname": hostname,
+		"message":  "Hello from the onboarding test",
 	}); err != nil {
 		slog.Error("writing response", "error", err)
 	}
