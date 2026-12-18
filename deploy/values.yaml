@@ -10,7 +10,7 @@ image:
   repository: ghcr.io/karppimc/onboarding-test
   # The commit SHA of the image to run. Release a new version by changing it in a
   # pull request, after CI has pushed the image for that commit
-  tag: "c4221e191ed841f91d15fe9dbf4ea82d105eb266"
+  tag: "21283e0736f74e4c572cdecf4183ba32d1aa13f3"
 
 port: 8080
 
